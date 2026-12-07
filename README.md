@@ -1,4 +1,4 @@
-[Uploading README (1).md…]()
+
 <div align="center">
 
 # `>_ PRAVINTHEKAA R.L.`
@@ -75,18 +75,35 @@ STATUS     : Exploring, experimenting and creating.
 
 ## `05 // GITHUB ANALYTICS`
 
+
+## `05 // GITHUB DASHBOARD`
+
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=pravinthekaa06k-rl&show_icons=true&hide_border=true&bg_color=0D0715&title_color=C77DFF&icon_color=B56BFF&text_color=E9D5FF&ring_color=9D4EDD" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pravinthekaa06k-rl&layout=compact&hide_border=true&bg_color=0D0715&title_color=C77DFF&text_color=E9D5FF" alt="Top languages" />
+### CONTRIBUTION OVERVIEW
 
-<img width="70%" src="https://streak-stats.demolab.com?user=pravinthekaa06k-rl&hide_border=true&background=0D0715&ring=C77DFF&fire=B56BFF&currStreakLabel=E9D5FF&sideLabels=E9D5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B8AAE" alt="GitHub streak" />
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pravinthekaa06k-rl&theme=github_dark" alt="GitHub contribution overview" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=pravinthekaa06k-rl&bg_color=0D0715&color=E9D5FF&line=B56BFF&point=C77DFF&area=true&hide_border=true" alt="Contribution activity graph" />
+### GITHUB STATISTICS
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=pravinthekaa06k-rl&show_icons=true&hide_border=true&bg_color=0D0715&title_color=C77DFF&icon_color=B56BFF&text_color=E9D5FF&rank_icon=github" alt="GitHub statistics" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pravinthekaa06k-rl&layout=compact&hide_border=true&bg_color=0D0715&title_color=C77DFF&text_color=E9D5FF" alt="Top languages" />
+
+### CONTRIBUTION STREAK
+
+<img width="75%" src="https://streak-stats.demolab.com?user=pravinthekaa06k-rl&theme=dark&hide_border=true&background=0D0715&ring=C77DFF&fire=B56BFF&currStreakLabel=E9D5FF&sideLabels=E9D5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B8AAE" alt="GitHub streak" />
+
+### CONTRIBUTION ACTIVITY
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=pravinthekaa06k-rl&bg_color=0D0715&color=E9D5FF&line=B56BFF&point=C77DFF&area=true&hide_border=true" alt="Contribution activity graph" />
+
+### GITHUB TROPHIES
+
+<img width="98%" src="https://github-profile-trophy.vercel.app/?username=pravinthekaa06k-rl&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
 
 </div>
 
-## `06 // CONNECT`
 
 <div align="center">
 
