@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/36000806/README.md)
 ## Hi there 👋
 
 <!--
@@ -7,7 +8,107 @@ Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
+- 👯 I’m looking to collaborate on ...<div align="center">
+
+# `>_ PRAVINTHEKAA R.L.`
+
+### Cybersecurity Student · Developer · Curious Builder
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=B56BFF&center=true&vCenter=true&width=650&lines=Exploring+the+world+of+cybersecurity;Building+and+learning+with+Python+%26+Java;Turning+ideas+into+working+projects;Learning.+Building.+Securing." alt="Typing animation" />
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-9B5DE5?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://pravinthekaa06k-rl.github.io/Pravinthekaa-s-Portfolio/home.html)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pravinthekaa-r-l-35a7aa396)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-5A189A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pravinthekaa06k-rl)
+
+<img src="https://komarev.com/ghpvc/?username=pravinthekaa06k-rl&style=for-the-badge&color=7B2CBF" alt="Profile views" />
+
+</div>
+
+---
+
+## `01 // ABOUT ME`
+
+```text
+NAME       : Pravinthekaa R.L.
+ROLE       : B.E. CSE (Cyber Security) Student
+FOCUS      : Cybersecurity | Software Development
+MINDSET    : Learn continuously. Build thoughtfully. Secure by design.
+STATUS     : Exploring, experimenting and creating.
+```
+
+- Interested in cybersecurity, secure systems and software development.
+- Learning by building projects and solving practical problems.
+- Currently strengthening my foundations in programming, databases and security.
+
+## `02 // TECH STACK`
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-1B1028?style=for-the-badge&logo=python&logoColor=B56BFF)
+![Java](https://img.shields.io/badge/Java-1B1028?style=for-the-badge&logo=openjdk&logoColor=B56BFF)
+![C](https://img.shields.io/badge/C-1B1028?style=for-the-badge&logo=c&logoColor=B56BFF)
+![HTML5](https://img.shields.io/badge/HTML5-1B1028?style=for-the-badge&logo=html5&logoColor=B56BFF)
+![CSS3](https://img.shields.io/badge/CSS3-1B1028?style=for-the-badge&logo=css3&logoColor=B56BFF)
+![MySQL](https://img.shields.io/badge/MySQL-1B1028?style=for-the-badge&logo=mysql&logoColor=B56BFF)
+![Git](https://img.shields.io/badge/Git-1B1028?style=for-the-badge&logo=git&logoColor=B56BFF)
+![GitHub](https://img.shields.io/badge/GitHub-1B1028?style=for-the-badge&logo=github&logoColor=B56BFF)
+![VS Code](https://img.shields.io/badge/VS_Code-1B1028?style=for-the-badge&logo=visualstudiocode&logoColor=B56BFF)
+
+</div>
+
+## `03 // CURRENTLY EXPLORING`
+
+| Area | Focus |
+|---|---|
+| Cybersecurity | Security fundamentals, log analysis and threat detection |
+| Programming | Python, Java and problem solving |
+| Development | HTML, CSS and application development |
+| Tools | Git, GitHub and TryHackMe |
+
+## `04 // FEATURED PROJECTS`
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🔐 AI Security Log Detection</h3>
+      <p>A project focused on analysing security logs and identifying suspicious activity.</p>
+      <a href="https://github.com/pravinthekaa06k-rl/AI-Security-Log-Detection">View repository →</a>
+    </td>
+    <td width="50%">
+      <h3>🌐 Personal Portfolio</h3>
+      <p>My portfolio space for projects, learning and development.</p>
+      <a href="https://pravinthekaa06k-rl.github.io/Pravinthekaa-s-Portfolio/home.html">Visit portfolio →</a>
+    </td>
+  </tr>
+</table>
+
+## `05 // GITHUB ANALYTICS`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=pravinthekaa06k-rl&show_icons=true&hide_border=true&bg_color=0D0715&title_color=C77DFF&icon_color=B56BFF&text_color=E9D5FF&ring_color=9D4EDD" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pravinthekaa06k-rl&layout=compact&hide_border=true&bg_color=0D0715&title_color=C77DFF&text_color=E9D5FF" alt="Top languages" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=pravinthekaa06k-rl&hide_border=true&background=0D0715&ring=C77DFF&fire=B56BFF&currStreakLabel=E9D5FF&sideLabels=E9D5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B8AAE" alt="GitHub streak" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=pravinthekaa06k-rl&bg_color=0D0715&color=E9D5FF&line=B56BFF&point=C77DFF&area=true&hide_border=true" alt="Contribution activity graph" />
+
+</div>
+
+## `06 // CONNECT`
+
+<div align="center">
+
+**Have an idea, opportunity or project to discuss? Let's connect.**
+
+[LinkedIn](https://www.linkedin.com/in/pravinthekaa-r-l-35a7aa396) · [Portfolio](https://pravinthekaa06k-rl.github.io/Pravinthekaa-s-Portfolio/home.html) · [GitHub](https://github.com/pravinthekaa06k-rl)
+
+### `> LEARN // BUILD // SECURE`
+
+<sub>Designed with a little purple, a lot of curiosity, and a cybersecurity mindset.</sub>
+
+</div>
+
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
