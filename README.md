@@ -33,7 +33,9 @@ STATUS     : Exploring, experimenting and creating.
 
 
 ## `02 // MY TECH UNIVERSE`
-
+<div align="center">
+  <img src="./tech-stack.svg" width="100%" alt="My neon purple tech stack"/>
+</div>
 <div align="center">
 
 ### ⚡ TECHNOLOGIES & PROGRAMMING
