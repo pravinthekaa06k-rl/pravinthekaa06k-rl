@@ -1,14 +1,5 @@
-[README.md](https://github.com/user-attachments/files/36000806/README.md)
-## Hi there 👋
-
-<!--
-**pravinthekaa06k-rl/pravinthekaa06k-rl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...<div align="center">
+[README.md](https://github.com/user-attachments/files/36000929/README.md)
+<div align="center">
 
 # `>_ PRAVINTHEKAA R.L.`
 
@@ -108,10 +99,3 @@ STATUS     : Exploring, experimenting and creating.
 <sub>Designed with a little purple, a lot of curiosity, and a cybersecurity mindset.</sub>
 
 </div>
-
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
