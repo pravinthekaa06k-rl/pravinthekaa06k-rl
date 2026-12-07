@@ -31,21 +31,35 @@ STATUS     : Exploring, experimenting and creating.
 - Learning by building projects and solving practical problems.
 - Currently strengthening my foundations in programming, databases and security.
 
-## `02 // TECH STACK`
+
+## `02 // MY TECH UNIVERSE`
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-1B1028?style=for-the-badge&logo=python&logoColor=B56BFF)
-![Java](https://img.shields.io/badge/Java-1B1028?style=for-the-badge&logo=openjdk&logoColor=B56BFF)
-![C](https://img.shields.io/badge/C-1B1028?style=for-the-badge&logo=c&logoColor=B56BFF)
-![HTML5](https://img.shields.io/badge/HTML5-1B1028?style=for-the-badge&logo=html5&logoColor=B56BFF)
-![CSS3](https://img.shields.io/badge/CSS3-1B1028?style=for-the-badge&logo=css3&logoColor=B56BFF)
-![MySQL](https://img.shields.io/badge/MySQL-1B1028?style=for-the-badge&logo=mysql&logoColor=B56BFF)
-![Git](https://img.shields.io/badge/Git-1B1028?style=for-the-badge&logo=git&logoColor=B56BFF)
-![GitHub](https://img.shields.io/badge/GitHub-1B1028?style=for-the-badge&logo=github&logoColor=B56BFF)
-![VS Code](https://img.shields.io/badge/VS_Code-1B1028?style=for-the-badge&logo=visualstudiocode&logoColor=B56BFF)
+### ⚡ TECHNOLOGIES & PROGRAMMING
+
+<img src="https://skillicons.dev/icons?i=html,css,c,cpp,java,python,js,react,mysql,git,github,vscode&theme=dark" />
+
+<br/><br/>
+
+### ◈ CORE COMPUTER SCIENCE
+
+<img src="https://img.shields.io/badge/DBMS-8A2BE2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/OOPs-9932CC?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Computer_Networks-7B2CBF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Operating_Systems-6A0DAD?style=for-the-badge" />
+
+<br/><br/>
+
+### 🔐 CYBERSECURITY
+
+<img src="https://img.shields.io/badge/Cryptography-9D4EDD?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Cybersecurity-7B2CBF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Linux-6A0DAD?style=for-the-badge&logo=linux&logoColor=white" />
+<img src="https://img.shields.io/badge/TryHackMe-9D4EDD?style=for-the-badge&logo=tryhackme&logoColor=white" />
 
 </div>
+
 
 ## `03 // CURRENTLY EXPLORING`
 
