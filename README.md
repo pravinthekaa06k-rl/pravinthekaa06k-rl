@@ -31,11 +31,12 @@ STATUS     : Exploring, experimenting and creating.
 - Learning by building projects and solving practical problems.
 - Currently strengthening my foundations in programming, databases and security.
 
-
 ## `02 // MY TECH UNIVERSE`
+
 <div align="center">
   <img src="./tech-stack.svg" width="100%" alt="My neon purple tech stack"/>
 </div>
+
 <div align="center">
 
 ### ⚡ TECHNOLOGIES & PROGRAMMING
@@ -61,7 +62,6 @@ STATUS     : Exploring, experimenting and creating.
 <img src="https://img.shields.io/badge/TryHackMe-9D4EDD?style=for-the-badge&logo=tryhackme&logoColor=white" />
 
 </div>
-
 
 ## `03 // CURRENTLY EXPLORING`
 
@@ -89,8 +89,6 @@ STATUS     : Exploring, experimenting and creating.
   </tr>
 </table>
 
-
-
 ## `05 // GITHUB DASHBOARD`
 
 <div align="center">
@@ -105,7 +103,7 @@ STATUS     : Exploring, experimenting and creating.
 
 ### CONTRIBUTION ACTIVITY
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=pravinthekaa06k-rl&bg_color=0D0715&color=E9D5FF&line=B56BFF&point=C77DFF&area=true&hide_border=true" alt="Contribution activity graph" />
+<img width="98%" src="https://ghchart.rshah.org/C77DFF/pravinthekaa06k-rl" alt="GitHub contribution calendar" />
 
 </div>
 
