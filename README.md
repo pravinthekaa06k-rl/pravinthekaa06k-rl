@@ -89,7 +89,6 @@ STATUS     : Exploring, experimenting and creating.
   </tr>
 </table>
 
-## `05 // GITHUB ANALYTICS`
 
 
 ## `05 // GITHUB DASHBOARD`
@@ -100,12 +99,6 @@ STATUS     : Exploring, experimenting and creating.
 
 <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pravinthekaa06k-rl&theme=github_dark" alt="GitHub contribution overview" />
 
-### GITHUB STATISTICS
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=pravinthekaa06k-rl&show_icons=true&hide_border=true&bg_color=0D0715&title_color=C77DFF&icon_color=B56BFF&text_color=E9D5FF&rank_icon=github" alt="GitHub statistics" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pravinthekaa06k-rl&layout=compact&hide_border=true&bg_color=0D0715&title_color=C77DFF&text_color=E9D5FF" alt="Top languages" />
-
 ### CONTRIBUTION STREAK
 
 <img width="75%" src="https://streak-stats.demolab.com?user=pravinthekaa06k-rl&theme=dark&hide_border=true&background=0D0715&ring=C77DFF&fire=B56BFF&currStreakLabel=E9D5FF&sideLabels=E9D5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B8AAE" alt="GitHub streak" />
@@ -114,21 +107,38 @@ STATUS     : Exploring, experimenting and creating.
 
 <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=pravinthekaa06k-rl&bg_color=0D0715&color=E9D5FF&line=B56BFF&point=C77DFF&area=true&hide_border=true" alt="Contribution activity graph" />
 
-### GITHUB TROPHIES
-
-<img width="98%" src="https://github-profile-trophy.vercel.app/?username=pravinthekaa06k-rl&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
-
 </div>
 
+---
+
+## `06 // CONNECT WITH ME`
 
 <div align="center">
 
-**Have an idea, opportunity or project to discuss? Let's connect.**
+<a href="https://www.linkedin.com/in/pravinthekaa-r-l-35a7aa396">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-[LinkedIn](https://www.linkedin.com/in/pravinthekaa-r-l-35a7aa396) · [Portfolio](https://pravinthekaa06k-rl.github.io/Pravinthekaa-s-Portfolio/home.html) · [GitHub](https://github.com/pravinthekaa06k-rl)
+<a href="https://github.com/pravinthekaa06k-rl">
+<img src="https://img.shields.io/badge/GitHub-Follow-5A189A?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-### `> LEARN // BUILD // SECURE`
+<a href="https://pravinthekaa06k-rl.github.io/Pravinthekaa-s-Portfolio/home.html">
+<img src="https://img.shields.io/badge/Portfolio-Explore-9B5DE5?style=for-the-badge&logo=firefox-browser&logoColor=white" />
+</a>
 
-<sub>Designed with a little purple, a lot of curiosity, and a cybersecurity mindset.</sub>
+<br/><br/>
+
+<a href="mailto:pravinthekaa.06k@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-C77DFF?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### `> LET'S BUILD SOMETHING GREAT`
+
+**Learn. Build. Secure. Repeat.**
+
+<sub>Designed with curiosity and a cybersecurity mindset.</sub>
 
 </div>
